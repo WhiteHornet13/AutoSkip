@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">AutoSkip</string>
+    <string name="service_description">Detecta el botón «Saltar anuncio» de la aplicación oficial de YouTube y lo pulsa por ti. Solo actúa en YouTube, funciona sin conexión y no recopila datos.</string>
+    <string name="notification_channel_name">Estado del servicio</string>
+    <string name="notification_channel_description">Aviso discreto mientras AutoSkip trabaja con YouTube</string>
+    <string name="notification_title">AutoSkip</string>
+    <string name="notification_active">Servicio activo</string>
+    <string name="notification_detecting">Detectando anuncios en YouTube</string>
+    <string name="notification_skipped">Anuncios saltados: %1$d</string>
+</resources>

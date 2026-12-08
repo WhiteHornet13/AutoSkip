@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Inicio -->
+    <string name="home_top_title">AutoSkip</string>
+    <string name="home_settings_cd">Abrir ajustes de accesibilidad de Android</string>
+
+    <string name="status_ready_title">Servicio listo</string>
+    <string name="status_ready_subtitle">Detectando anuncios en YouTube</string>
+    <string name="status_paused_title">Servicio en pausa</string>
+    <string name="status_paused_subtitle">AutoSkip está desactivado. Actívalo para detectar anuncios</string>
+    <string name="status_missing_title">Servicio no activado</string>
+    <string name="status_missing_subtitle">Necesita activar el servicio de accesibilidad</string>
+    <string name="status_activate">Activar servicio</string>
+    <string name="status_details">Ver estado</string>
+    <string name="status_icon_ready_cd">Correcto</string>
+    <string name="status_icon_paused_cd">En pausa</string>
+    <string name="status_icon_missing_cd">Atención</string>
+
+    <string name="switch_label">AutoSkip</string>
+    <string name="switch_on">Activado</string>
+    <string name="switch_off">Desactivado</string>
+
+    <string name="target_label">Aplicación objetivo</string>
+    <string name="target_value">YouTube</string>
+    <string name="target_not_installed">YouTube (no instalado)</string>
+    <string name="target_ok_cd">Instalada</string>
+    <string name="target_missing_cd">No instalada</string>
+    <string name="permissions_label">Permisos</string>
+    <string name="permissions_granted">Accesibilidad activada</string>
+    <string name="permissions_missing">Accesibilidad sin activar</string>
+
+    <string name="counter_label">Anuncios saltados</string>
+    <string name="counter_caption">en esta sesión</string>
+    <string name="counter_total">Total acumulado: %1$d</string>
+
+    <string name="privacy_title">Tu privacidad, primero</string>
+    <string name="privacy_body">Sin conexión a Internet · Sin recopilación de datos · Uso 100 % local</string>
+
+    <!-- Activar el servicio -->
+    <string name="setup_title">Activar el servicio</string>
+    <string name="setup_back_cd">Volver</string>
+    <string name="setup_heading">Permite el servicio de accesibilidad</string>
+    <string name="setup_body">Para que AutoSkip funcione, necesitamos activar el servicio de accesibilidad en Android.</string>
+    <string name="setup_step_1">Ve a Ajustes &gt; Accesibilidad</string>
+    <string name="setup_step_2">Selecciona AutoSkip</string>
+    <string name="setup_step_3">Activa el servicio</string>
+    <string name="setup_button">Ir a Ajustes</string>
+    <string name="setup_more">Más información</string>
+    <string name="setup_info_title">Sobre el servicio de accesibilidad</string>
+    <string name="setup_info_body">AutoSkip usa este servicio únicamente para detectar y pulsar el botón «Saltar anuncio» en la aplicación oficial de YouTube. No usa Internet ni guarda datos personales.\n\nSi Android bloquea la activación (instalación fuera de Google Play), abre la información de la aplicación, pulsa ⋮ y elige «Permitir ajustes restringidos».</string>
+    <string name="setup_info_ok">Entendido</string>
+    <string name="setup_info_app">Info de la app</string>
+
+    <!-- Servicio activo -->
+    <string name="active_title">AutoSkip activo</string>
+    <string name="active_body">Funciona automáticamente al abrir YouTube</string>
+    <string name="active_info_title">Solo actúa en YouTube</string>
+    <string name="active_info_body">No consume recursos en otras aplicaciones</string>
+    <string name="active_deactivate">Desactivar</string>
+</resources>
